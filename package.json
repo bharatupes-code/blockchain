@@ -1,0 +1,18 @@
+{
+  "name": "trustid",
+  "version": "1.0.0",
+  "description": "Blockchain-based secure platform for identity, access control and digital asset management (ABGROUP prototype)",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node scripts/start.js",
+    "reset": "node scripts/start.js --reset",
+    "test": "node scripts/e2e-test.js",
+    "test:contracts": "cd contracts && forge test -vv",
+    "build:contracts": "cd contracts && forge build && cd .. && node scripts/export-artifacts.js",
+    "deploy": "node scripts/deploy.js"
+  }
+}
