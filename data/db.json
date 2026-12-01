@@ -1,0 +1,1344 @@
+{
+ "didDocs": {
+  "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": {
+   "document": {
+    "@context": [
+     "https://www.w3.org/ns/did/v1"
+    ],
+    "id": "did:abg:31337:0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+    "verificationMethod": [
+     {
+      "id": "did:abg:31337:0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266#controller",
+      "type": "EcdsaSecp256k1RecoveryMethod2020",
+      "controller": "did:abg:31337:0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+      "blockchainAccountId": "eip155:31337:0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+     }
+    ],
+    "authentication": [
+     "did:abg:31337:0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266#controller"
+    ],
+    "assertionMethod": [
+     "did:abg:31337:0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266#controller"
+    ],
+    "alsoKnownAs": [
+     "National Trust Consortium"
+    ],
+    "service": [
+     {
+      "id": "did:abg:31337:0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266#inbox",
+      "type": "CredentialInbox",
+      "serviceEndpoint": "http://localhost:4000/api"
+     }
+    ]
+   },
+   "docHash": "0x4267e7bab3b65c7d4aeaf29ac0f2b2bd2ea681cd704005786b572e3181cebdd3",
+   "anchoredAt": 1792664988522
+  },
+  "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": {
+   "document": {
+    "@context": [
+     "https://www.w3.org/ns/did/v1"
+    ],
+    "id": "did:abg:31337:0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+    "verificationMethod": [
+     {
+      "id": "did:abg:31337:0x70997970c51812dc3a010c7d01b50e0d17dc79c8#controller",
+      "type": "EcdsaSecp256k1RecoveryMethod2020",
+      "controller": "did:abg:31337:0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+      "blockchainAccountId": "eip155:31337:0x70997970C51812dc3A010C7d01b50e0d17dc79C8"
+     }
+    ],
+    "authentication": [
+     "did:abg:31337:0x70997970c51812dc3a010c7d01b50e0d17dc79c8#controller"
+    ],
+    "assertionMethod": [
+     "did:abg:31337:0x70997970c51812dc3a010c7d01b50e0d17dc79c8#controller"
+    ],
+    "alsoKnownAs": [
+     "University A"
+    ],
+    "service": [
+     {
+      "id": "did:abg:31337:0x70997970c51812dc3a010c7d01b50e0d17dc79c8#inbox",
+      "type": "CredentialInbox",
+      "serviceEndpoint": "http://localhost:4000/api"
+     }
+    ]
+   },
+   "docHash": "0x421157b5dc7c3a019b01da9af663a22a40793ff726915adbf77df97394899650",
+   "anchoredAt": 1792664988875
+  },
+  "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc": {
+   "document": {
+    "@context": [
+     "https://www.w3.org/ns/did/v1"
+    ],
+    "id": "did:abg:31337:0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+    "verificationMethod": [
+     {
+      "id": "did:abg:31337:0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc#controller",
+      "type": "EcdsaSecp256k1RecoveryMethod2020",
+      "controller": "did:abg:31337:0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+      "blockchainAccountId": "eip155:31337:0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC"
+     }
+    ],
+    "authentication": [
+     "did:abg:31337:0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc#controller"
+    ],
+    "assertionMethod": [
+     "did:abg:31337:0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc#controller"
+    ],
+    "alsoKnownAs": [
+     "Research Institute B"
+    ],
+    "service": [
+     {
+      "id": "did:abg:31337:0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc#inbox",
+      "type": "CredentialInbox",
+      "serviceEndpoint": "http://localhost:4000/api"
+     }
+    ]
+   },
+   "docHash": "0xf20ecaecd62a99e025f0866d657c582643cd52ee46590d3b5255512b5f6f99b9",
+   "anchoredAt": 1792664989214
+  },
+  "0x90f79bf6eb2c4f870365e785982e1f101e93b906": {
+   "document": {
+    "@context": [
+     "https://www.w3.org/ns/did/v1"
+    ],
+    "id": "did:abg:31337:0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+    "verificationMethod": [
+     {
+      "id": "did:abg:31337:0x90f79bf6eb2c4f870365e785982e1f101e93b906#controller",
+      "type": "EcdsaSecp256k1RecoveryMethod2020",
+      "controller": "did:abg:31337:0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+      "blockchainAccountId": "eip155:31337:0x90F79bf6EB2c4f870365E785982E1f101E93b906"
+     }
+    ],
+    "authentication": [
+     "did:abg:31337:0x90f79bf6eb2c4f870365e785982e1f101e93b906#controller"
+    ],
+    "assertionMethod": [
+     "did:abg:31337:0x90f79bf6eb2c4f870365e785982e1f101e93b906#controller"
+    ],
+    "alsoKnownAs": [
+     "Compliance Auditor"
+    ],
+    "service": [
+     {
+      "id": "did:abg:31337:0x90f79bf6eb2c4f870365e785982e1f101e93b906#inbox",
+      "type": "CredentialInbox",
+      "serviceEndpoint": "http://localhost:4000/api"
+     }
+    ]
+   },
+   "docHash": "0x98658ce6b477abcf474b5935da898f332bedb38a12dac23953a6300e2d39ca32",
+   "anchoredAt": 1792664989539
+  },
+  "0x25d22ba16a6b61902a73190c52bd839f8185a045": {
+   "document": {
+    "@context": [
+     "https://www.w3.org/ns/did/v1"
+    ],
+    "id": "did:abg:31337:0x25d22ba16a6b61902a73190c52bd839f8185a045",
+    "verificationMethod": [
+     {
+      "id": "did:abg:31337:0x25d22ba16a6b61902a73190c52bd839f8185a045#controller",
+      "type": "EcdsaSecp256k1RecoveryMethod2020",
+      "controller": "did:abg:31337:0x25d22ba16a6b61902a73190c52bd839f8185a045",
+      "blockchainAccountId": "eip155:31337:0x25d22ba16A6b61902A73190C52Bd839F8185A045"
+     }
+    ],
+    "authentication": [
+     "did:abg:31337:0x25d22ba16a6b61902a73190c52bd839f8185a045#controller"
+    ],
+    "assertionMethod": [
+     "did:abg:31337:0x25d22ba16a6b61902a73190c52bd839f8185a045#controller"
+    ],
+    "alsoKnownAs": [
+     "Jane Doe"
+    ],
+    "service": [
+     {
+      "id": "did:abg:31337:0x25d22ba16a6b61902a73190c52bd839f8185a045#inbox",
+      "type": "CredentialInbox",
+      "serviceEndpoint": "http://localhost:4000/api/inbox"
+     }
+    ]
+   },
+   "docHash": "0x66aea192fb540b6b80587e217faff3be6ca0f0a76861b08887c9891c16f33874",
+   "anchoredAt": 1792665179919
+  },
+  "0x5b0ce112b846a9a2d33e2fffd0fcc42d10a2b897": {
+   "document": {
+    "@context": [
+     "https://www.w3.org/ns/did/v1"
+    ],
+    "id": "did:abg:31337:0x5b0ce112b846a9a2d33e2fffd0fcc42d10a2b897",
+    "verificationMethod": [
+     {
+      "id": "did:abg:31337:0x5b0ce112b846a9a2d33e2fffd0fcc42d10a2b897#controller",
+      "type": "EcdsaSecp256k1RecoveryMethod2020",
+      "controller": "did:abg:31337:0x5b0ce112b846a9a2d33e2fffd0fcc42d10a2b897",
+      "blockchainAccountId": "eip155:31337:0x5b0cE112B846A9a2d33e2FffD0FcC42d10A2b897"
+     }
+    ],
+    "authentication": [
+     "did:abg:31337:0x5b0ce112b846a9a2d33e2fffd0fcc42d10a2b897#controller"
+    ],
+    "assertionMethod": [
+     "did:abg:31337:0x5b0ce112b846a9a2d33e2fffd0fcc42d10a2b897#controller"
+    ],
+    "alsoKnownAs": [
+     "Mallory (attacker)"
+    ],
+    "service": [
+     {
+      "id": "did:abg:31337:0x5b0ce112b846a9a2d33e2fffd0fcc42d10a2b897#inbox",
+      "type": "CredentialInbox",
+      "serviceEndpoint": "http://localhost:4000/api/inbox"
+     }
+    ]
+   },
+   "docHash": "0xb7a203f2ac429d1c563bdbee77c966fc600883e6382372d3cd7f4ca5d54a1b8a",
+   "anchoredAt": 1792665243753
+  },
+  "0xef66edb1a6ea101c5aeda3a5ebc0336eee05e5ae": {
+   "document": {
+    "@context": [
+     "https://www.w3.org/ns/did/v1"
+    ],
+    "id": "did:abg:31337:0xef66edb1a6ea101c5aeda3a5ebc0336eee05e5ae",
+    "verificationMethod": [
+     {
+      "id": "did:abg:31337:0xef66edb1a6ea101c5aeda3a5ebc0336eee05e5ae#controller",
+      "type": "EcdsaSecp256k1RecoveryMethod2020",
+      "controller": "did:abg:31337:0xef66edb1a6ea101c5aeda3a5ebc0336eee05e5ae",
+      "blockchainAccountId": "eip155:31337:0xEF66eDB1A6eA101c5aEdA3A5ebC0336EeE05e5AE"
+     }
+    ],
+    "authentication": [
+     "did:abg:31337:0xef66edb1a6ea101c5aeda3a5ebc0336eee05e5ae#controller"
+    ],
+    "assertionMethod": [
+     "did:abg:31337:0xef66edb1a6ea101c5aeda3a5ebc0336eee05e5ae#controller"
+    ],
+    "alsoKnownAs": [
+     "Jane Doe"
+    ],
+    "service": [
+     {
+      "id": "did:abg:31337:0xef66edb1a6ea101c5aeda3a5ebc0336eee05e5ae#inbox",
+      "type": "CredentialInbox",
+      "serviceEndpoint": "http://127.0.0.1:4000/api/inbox"
+     }
+    ]
+   },
+   "docHash": "0x20f7740b0d1855f36c016b658eeb4625c22019e393daca7ce08677f550537d9a",
+   "anchoredAt": 1795568322393
+  },
+  "0x9d7fd4ff2ca47b5d91203cc93db9f070f4c0763f": {
+   "document": {
+    "@context": [
+     "https://www.w3.org/ns/did/v1"
+    ],
+    "id": "did:abg:31337:0x9d7fd4ff2ca47b5d91203cc93db9f070f4c0763f",
+    "verificationMethod": [
+     {
+      "id": "did:abg:31337:0x9d7fd4ff2ca47b5d91203cc93db9f070f4c0763f#controller",
+      "type": "EcdsaSecp256k1RecoveryMethod2020",
+      "controller": "did:abg:31337:0x9d7fd4ff2ca47b5d91203cc93db9f070f4c0763f",
+      "blockchainAccountId": "eip155:31337:0x9d7fd4FF2cA47b5d91203Cc93DB9f070f4c0763F"
+     }
+    ],
+    "authentication": [
+     "did:abg:31337:0x9d7fd4ff2ca47b5d91203cc93db9f070f4c0763f#controller"
+    ],
+    "assertionMethod": [
+     "did:abg:31337:0x9d7fd4ff2ca47b5d91203cc93db9f070f4c0763f#controller"
+    ],
+    "alsoKnownAs": [
+     "Jane Doe"
+    ],
+    "service": [
+     {
+      "id": "did:abg:31337:0x9d7fd4ff2ca47b5d91203cc93db9f070f4c0763f#inbox",
+      "type": "CredentialInbox",
+      "serviceEndpoint": "http://127.0.0.1:4000/api/inbox"
+     }
+    ]
+   },
+   "docHash": "0xf216bbf61f3e9ed304c30458a864bdaba1d1f20c739576acd138ba0d73c33090",
+   "anchoredAt": 1795602987451
+  },
+  "0x34691c1f1ca1d08072109c401af443bc91906c05": {
+   "document": {
+    "@context": [
+     "https://www.w3.org/ns/did/v1"
+    ],
+    "id": "did:abg:31337:0x34691c1f1ca1d08072109c401af443bc91906c05",
+    "verificationMethod": [
+     {
+      "id": "did:abg:31337:0x34691c1f1ca1d08072109c401af443bc91906c05#controller",
+      "type": "EcdsaSecp256k1RecoveryMethod2020",
+      "controller": "did:abg:31337:0x34691c1f1ca1d08072109c401af443bc91906c05",
+      "blockchainAccountId": "eip155:31337:0x34691C1F1cA1D08072109c401af443bc91906c05"
+     }
+    ],
+    "authentication": [
+     "did:abg:31337:0x34691c1f1ca1d08072109c401af443bc91906c05#controller"
+    ],
+    "assertionMethod": [
+     "did:abg:31337:0x34691c1f1ca1d08072109c401af443bc91906c05#controller"
+    ],
+    "alsoKnownAs": [
+     "Mallory (attacker)"
+    ],
+    "service": [
+     {
+      "id": "did:abg:31337:0x34691c1f1ca1d08072109c401af443bc91906c05#inbox",
+      "type": "CredentialInbox",
+      "serviceEndpoint": "http://127.0.0.1:4000/api/inbox"
+     }
+    ]
+   },
+   "docHash": "0x011506ff2f70838d485d7ede49de9d1e0e6e0f7edb5862a16e7692e831ec88e4",
+   "anchoredAt": 1795603065484
+  },
+  "0xe5191ebdc187e003b2b088cbedd358c56e01c6f9": {
+   "document": {
+    "@context": [
+     "https://www.w3.org/ns/did/v1"
+    ],
+    "id": "did:abg:31337:0xe5191ebdc187e003b2b088cbedd358c56e01c6f9",
+    "verificationMethod": [
+     {
+      "id": "did:abg:31337:0xe5191ebdc187e003b2b088cbedd358c56e01c6f9#controller",
+      "type": "EcdsaSecp256k1RecoveryMethod2020",
+      "controller": "did:abg:31337:0xe5191ebdc187e003b2b088cbedd358c56e01c6f9",
+      "blockchainAccountId": "eip155:31337:0xE5191eBdC187e003B2b088CbeDd358C56e01c6f9"
+     }
+    ],
+    "authentication": [
+     "did:abg:31337:0xe5191ebdc187e003b2b088cbedd358c56e01c6f9#controller"
+    ],
+    "assertionMethod": [
+     "did:abg:31337:0xe5191ebdc187e003b2b088cbedd358c56e01c6f9#controller"
+    ],
+    "alsoKnownAs": [
+     "BHARAT KUMAR SAH"
+    ],
+    "service": [
+     {
+      "id": "did:abg:31337:0xe5191ebdc187e003b2b088cbedd358c56e01c6f9#inbox",
+      "type": "CredentialInbox",
+      "serviceEndpoint": "http://127.0.0.1:4000/api/inbox"
+     }
+    ]
+   },
+   "docHash": "0xb2b4d2183c2b0229bba27955672cfddb699f3d9ba36f48533fd23bfcb386e717",
+   "anchoredAt": 1795747454844
+  },
+  "0x0946f8d9dd9288794ee05089a5018176c9607b33": {
+   "document": {
+    "@context": [
+     "https://www.w3.org/ns/did/v1"
+    ],
+    "id": "did:abg:31337:0x0946f8d9dd9288794ee05089a5018176c9607b33",
+    "verificationMethod": [
+     {
+      "id": "did:abg:31337:0x0946f8d9dd9288794ee05089a5018176c9607b33#controller",
+      "type": "EcdsaSecp256k1RecoveryMethod2020",
+      "controller": "did:abg:31337:0x0946f8d9dd9288794ee05089a5018176c9607b33",
+      "blockchainAccountId": "eip155:31337:0x0946F8d9dD9288794EE05089A5018176C9607B33"
+     }
+    ],
+    "authentication": [
+     "did:abg:31337:0x0946f8d9dd9288794ee05089a5018176c9607b33#controller"
+    ],
+    "assertionMethod": [
+     "did:abg:31337:0x0946f8d9dd9288794ee05089a5018176c9607b33#controller"
+    ],
+    "alsoKnownAs": [
+     "Jane Doe"
+    ],
+    "service": [
+     {
+      "id": "did:abg:31337:0x0946f8d9dd9288794ee05089a5018176c9607b33#inbox",
+      "type": "CredentialInbox",
+      "serviceEndpoint": "http://127.0.0.1:4000/api/inbox"
+     }
+    ]
+   },
+   "docHash": "0xea916748520212d14bf7309994daff39dcf50292797298ff1d3ae3f847786f54",
+   "anchoredAt": 1795748131747
+  },
+  "0x032268f3fa67145d779c71a0a41b49f56154b120": {
+   "document": {
+    "@context": [
+     "https://www.w3.org/ns/did/v1"
+    ],
+    "id": "did:abg:31337:0x032268f3fa67145d779c71a0a41b49f56154b120",
+    "verificationMethod": [
+     {
+      "id": "did:abg:31337:0x032268f3fa67145d779c71a0a41b49f56154b120#controller",
+      "type": "EcdsaSecp256k1RecoveryMethod2020",
+      "controller": "did:abg:31337:0x032268f3fa67145d779c71a0a41b49f56154b120",
+      "blockchainAccountId": "eip155:31337:0x032268F3fa67145d779C71A0A41b49F56154B120"
+     }
+    ],
+    "authentication": [
+     "did:abg:31337:0x032268f3fa67145d779c71a0a41b49f56154b120#controller"
+    ],
+    "assertionMethod": [
+     "did:abg:31337:0x032268f3fa67145d779c71a0a41b49f56154b120#controller"
+    ],
+    "alsoKnownAs": [
+     "Mallory (attacker)"
+    ],
+    "service": [
+     {
+      "id": "did:abg:31337:0x032268f3fa67145d779c71a0a41b49f56154b120#inbox",
+      "type": "CredentialInbox",
+      "serviceEndpoint": "http://127.0.0.1:4000/api/inbox"
+     }
+    ]
+   },
+   "docHash": "0x30f64a5adcd9ac24d276bd12ffea7d924cd541304352efee03e1bb583bdec6f6",
+   "anchoredAt": 1795748413685
+  },
+  "0xccbe4d1048b2dc8f313ea29b1ee92cce4e062d29": {
+   "document": {
+    "@context": [
+     "https://www.w3.org/ns/did/v1"
+    ],
+    "id": "did:abg:31337:0xccbe4d1048b2dc8f313ea29b1ee92cce4e062d29",
+    "verificationMethod": [
+     {
+      "id": "did:abg:31337:0xccbe4d1048b2dc8f313ea29b1ee92cce4e062d29#controller",
+      "type": "EcdsaSecp256k1RecoveryMethod2020",
+      "controller": "did:abg:31337:0xccbe4d1048b2dc8f313ea29b1ee92cce4e062d29",
+      "blockchainAccountId": "eip155:31337:0xcCbe4d1048B2Dc8f313eA29b1ee92CCE4e062D29"
+     }
+    ],
+    "authentication": [
+     "did:abg:31337:0xccbe4d1048b2dc8f313ea29b1ee92cce4e062d29#controller"
+    ],
+    "assertionMethod": [
+     "did:abg:31337:0xccbe4d1048b2dc8f313ea29b1ee92cce4e062d29#controller"
+    ],
+    "alsoKnownAs": [
+     "BHARAT KUMAR SAH"
+    ],
+    "service": [
+     {
+      "id": "did:abg:31337:0xccbe4d1048b2dc8f313ea29b1ee92cce4e062d29#inbox",
+      "type": "CredentialInbox",
+      "serviceEndpoint": "http://127.0.0.1:4000/api/inbox"
+     }
+    ]
+   },
+   "docHash": "0x435593861213caf695f8a5eff99fd3c18190da9f804ba2ceb075afe06d6da108",
+   "anchoredAt": 1795750009017
+  },
+  "0x7b4a4dacb754fa4915c5833a5592d0c032ac8e8f": {
+   "document": {
+    "@context": [
+     "https://www.w3.org/ns/did/v1"
+    ],
+    "id": "did:abg:31337:0x7b4a4dacb754fa4915c5833a5592d0c032ac8e8f",
+    "verificationMethod": [
+     {
+      "id": "did:abg:31337:0x7b4a4dacb754fa4915c5833a5592d0c032ac8e8f#controller",
+      "type": "EcdsaSecp256k1RecoveryMethod2020",
+      "controller": "did:abg:31337:0x7b4a4dacb754fa4915c5833a5592d0c032ac8e8f",
+      "blockchainAccountId": "eip155:31337:0x7b4A4Dacb754Fa4915c5833a5592D0c032ac8e8F"
+     }
+    ],
+    "authentication": [
+     "did:abg:31337:0x7b4a4dacb754fa4915c5833a5592d0c032ac8e8f#controller"
+    ],
+    "assertionMethod": [
+     "did:abg:31337:0x7b4a4dacb754fa4915c5833a5592d0c032ac8e8f#controller"
+    ],
+    "alsoKnownAs": [
+     "Bharat Kumar "
+    ],
+    "service": [
+     {
+      "id": "did:abg:31337:0x7b4a4dacb754fa4915c5833a5592d0c032ac8e8f#inbox",
+      "type": "CredentialInbox",
+      "serviceEndpoint": "http://127.0.0.1:4000/api/inbox"
+     }
+    ]
+   },
+   "docHash": "0x5fb6f73b584f6a8987a52f5b5e65da1453a78cece15e3a9cc1ce7f9b21f3076d",
+   "anchoredAt": 1796013208339
+  },
+  "0x5bd494a589e9d843f67a59b810b3defaaf091b6a": {
+   "document": {
+    "@context": [
+     "https://www.w3.org/ns/did/v1"
+    ],
+    "id": "did:abg:31337:0x5bd494a589e9d843f67a59b810b3defaaf091b6a",
+    "verificationMethod": [
+     {
+      "id": "did:abg:31337:0x5bd494a589e9d843f67a59b810b3defaaf091b6a#controller",
+      "type": "EcdsaSecp256k1RecoveryMethod2020",
+      "controller": "did:abg:31337:0x5bd494a589e9d843f67a59b810b3defaaf091b6a",
+      "blockchainAccountId": "eip155:31337:0x5BD494A589e9D843F67a59b810B3Defaaf091b6A"
+     }
+    ],
+    "authentication": [
+     "did:abg:31337:0x5bd494a589e9d843f67a59b810b3defaaf091b6a#controller"
+    ],
+    "assertionMethod": [
+     "did:abg:31337:0x5bd494a589e9d843f67a59b810b3defaaf091b6a#controller"
+    ],
+    "alsoKnownAs": [
+     "Mallory (attacker)"
+    ],
+    "service": [
+     {
+      "id": "did:abg:31337:0x5bd494a589e9d843f67a59b810b3defaaf091b6a#inbox",
+      "type": "CredentialInbox",
+      "serviceEndpoint": "http://127.0.0.1:4000/api/inbox"
+     }
+    ]
+   },
+   "docHash": "0xc8dc0a9a56d7d858cf0cdd85c07212474b5b5bc7c6fedb947f3e05f90cf9d9fa",
+   "anchoredAt": 1796013404273
+  },
+  "0xc8f30228e4b34fddd2846b60905e2561ed7f6691": {
+   "document": {
+    "@context": [
+     "https://www.w3.org/ns/did/v1"
+    ],
+    "id": "did:abg:31337:0xc8f30228e4b34fddd2846b60905e2561ed7f6691",
+    "verificationMethod": [
+     {
+      "id": "did:abg:31337:0xc8f30228e4b34fddd2846b60905e2561ed7f6691#controller",
+      "type": "EcdsaSecp256k1RecoveryMethod2020",
+      "controller": "did:abg:31337:0xc8f30228e4b34fddd2846b60905e2561ed7f6691",
+      "blockchainAccountId": "eip155:31337:0xc8f30228e4B34fddD2846b60905e2561Ed7F6691"
+     }
+    ],
+    "authentication": [
+     "did:abg:31337:0xc8f30228e4b34fddd2846b60905e2561ed7f6691#controller"
+    ],
+    "assertionMethod": [
+     "did:abg:31337:0xc8f30228e4b34fddd2846b60905e2561ed7f6691#controller"
+    ],
+    "alsoKnownAs": [
+     "Jane Doe"
+    ],
+    "service": [
+     {
+      "id": "did:abg:31337:0xc8f30228e4b34fddd2846b60905e2561ed7f6691#inbox",
+      "type": "CredentialInbox",
+      "serviceEndpoint": "http://127.0.0.1:4000/api/inbox"
+     }
+    ]
+   },
+   "docHash": "0xd76a841482a5048e40592909b0b84f34a4e36a4e29b210a95824e62feb13a2cc",
+   "anchoredAt": 1796013589936
+  },
+  "0xfff028cff24e5c7886366d1e35aee90ce18d4472": {
+   "document": {
+    "@context": [
+     "https://www.w3.org/ns/did/v1"
+    ],
+    "id": "did:abg:31337:0xfff028cff24e5c7886366d1e35aee90ce18d4472",
+    "verificationMethod": [
+     {
+      "id": "did:abg:31337:0xfff028cff24e5c7886366d1e35aee90ce18d4472#controller",
+      "type": "EcdsaSecp256k1RecoveryMethod2020",
+      "controller": "did:abg:31337:0xfff028cff24e5c7886366d1e35aee90ce18d4472",
+      "blockchainAccountId": "eip155:31337:0xFff028cfF24E5c7886366D1e35aee90CE18d4472"
+     }
+    ],
+    "authentication": [
+     "did:abg:31337:0xfff028cff24e5c7886366d1e35aee90ce18d4472#controller"
+    ],
+    "assertionMethod": [
+     "did:abg:31337:0xfff028cff24e5c7886366d1e35aee90ce18d4472#controller"
+    ],
+    "alsoKnownAs": [
+     "Mallory (attacker)"
+    ],
+    "service": [
+     {
+      "id": "did:abg:31337:0xfff028cff24e5c7886366d1e35aee90ce18d4472#inbox",
+      "type": "CredentialInbox",
+      "serviceEndpoint": "http://127.0.0.1:4000/api/inbox"
+     }
+    ]
+   },
+   "docHash": "0x084bc51f5e8a14f630a96223f8dbd2c4cbb02390edd7255460be41f22b6c5e45",
+   "anchoredAt": 1796014143031
+  },
+  "0xb5c4199dd4c8cf743362979115b5c7c429d2863b": {
+   "document": {
+    "@context": [
+     "https://www.w3.org/ns/did/v1"
+    ],
+    "id": "did:abg:31337:0xb5c4199dd4c8cf743362979115b5c7c429d2863b",
+    "verificationMethod": [
+     {
+      "id": "did:abg:31337:0xb5c4199dd4c8cf743362979115b5c7c429d2863b#controller",
+      "type": "EcdsaSecp256k1RecoveryMethod2020",
+      "controller": "did:abg:31337:0xb5c4199dd4c8cf743362979115b5c7c429d2863b",
+      "blockchainAccountId": "eip155:31337:0xb5C4199dd4c8cf743362979115B5c7C429D2863B"
+     }
+    ],
+    "authentication": [
+     "did:abg:31337:0xb5c4199dd4c8cf743362979115b5c7c429d2863b#controller"
+    ],
+    "assertionMethod": [
+     "did:abg:31337:0xb5c4199dd4c8cf743362979115b5c7c429d2863b#controller"
+    ],
+    "alsoKnownAs": [
+     "Bharat Kumar Sah"
+    ],
+    "service": [
+     {
+      "id": "did:abg:31337:0xb5c4199dd4c8cf743362979115b5c7c429d2863b#inbox",
+      "type": "CredentialInbox",
+      "serviceEndpoint": "http://127.0.0.1:4000/api/inbox"
+     }
+    ]
+   },
+   "docHash": "0x284618de5e5b8a7453d3a50bef5cb82cc18f65cf8fed847aef595d9dc8963a5c",
+   "anchoredAt": 1796016059663
+  }
+ },
+ "credentials": {
+  "0xf9d8c8876d3e21504287c6806577cc7b0d4092a5198c49173c3773acf1cd4218": {
+   "credId": "0xf9d8c8876d3e21504287c6806577cc7b0d4092a5198c49173c3773acf1cd4218",
+   "vc": {
+    "@context": [
+     "https://www.w3.org/ns/credentials/v2"
+    ],
+    "type": [
+     "VerifiableCredential",
+     "ResearcherCredential"
+    ],
+    "issuer": {
+     "id": "did:abg:31337:0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+     "name": "University A"
+    },
+    "validFrom": "2026-10-22T10:32:59.000Z",
+    "validUntil": "2027-10-22T10:32:59.000Z",
+    "credentialSubject": {
+     "id": "did:abg:31337:0x25d22ba16a6b61902a73190c52bd839f8185a045",
+     "name": "Jane Doe",
+     "role": "Researcher",
+     "department": "Biotechnology",
+     "clearanceLevel": 3,
+     "memberId": "UA-2026-0412"
+    },
+    "credentialStatus": {
+     "type": "TrustIDOnChainStatus",
+     "registry": "eip155:31337:0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0"
+    },
+    "nonce": "0x69538c6130837b92adbbb658252d7497",
+    "proof": {
+     "type": "EcdsaSecp256k1RecoverySignature2020",
+     "created": "2026-10-22T10:32:59.000Z",
+     "verificationMethod": "did:abg:31337:0x70997970c51812dc3a010c7d01b50e0d17dc79c8#controller",
+     "proofPurpose": "assertionMethod",
+     "proofValue": "0x29457f080fa2212f99353a89fb634764f68f14733f306c35fb85c10a3a8786826bf343614b2dedefdf1d67c8b8919807796625e5520ce0a8b4396eff567354bd1b"
+    }
+   },
+   "subject": "0x25d22ba16A6b61902A73190C52Bd839F8185A045",
+   "issuer": "universityA",
+   "type": "ResearcherCredential",
+   "issuedAt": 1792665191037
+  },
+  "0xdcd16c2054f54c57fbc0db488893f582ef5266fc23ff88f0df992c414e587f3f": {
+   "credId": "0xdcd16c2054f54c57fbc0db488893f582ef5266fc23ff88f0df992c414e587f3f",
+   "vc": {
+    "@context": [
+     "https://www.w3.org/ns/credentials/v2"
+    ],
+    "type": [
+     "VerifiableCredential",
+     "ResearcherCredential"
+    ],
+    "issuer": {
+     "id": "did:abg:31337:0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+     "name": "University A"
+    },
+    "validFrom": "2026-10-22T10:34:05.000Z",
+    "validUntil": "2027-10-22T10:34:05.000Z",
+    "credentialSubject": {
+     "id": "did:abg:31337:0x25d22ba16a6b61902a73190c52bd839f8185a045",
+     "name": "Jane Doe",
+     "role": "Researcher",
+     "department": "Biotechnology",
+     "clearanceLevel": 3,
+     "memberId": "UA-2026-0412"
+    },
+    "credentialStatus": {
+     "type": "TrustIDOnChainStatus",
+     "registry": "eip155:31337:0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0"
+    },
+    "nonce": "0x9513e0f7b0d90c89d8452b5402d2e1f5",
+    "proof": {
+     "type": "EcdsaSecp256k1RecoverySignature2020",
+     "created": "2026-10-22T10:34:05.000Z",
+     "verificationMethod": "did:abg:31337:0x70997970c51812dc3a010c7d01b50e0d17dc79c8#controller",
+     "proofPurpose": "assertionMethod",
+     "proofValue": "0xc27c9f9e241ab3a38e4eb80eed4fd019703b291c29ee944f31261b23793ba0cd2f2be12742c1a317ecfdba8867e4824f09c07400aa2fc5799f675de9bb56ec3e1b"
+    }
+   },
+   "subject": "0x25d22ba16A6b61902A73190C52Bd839F8185A045",
+   "issuer": "universityA",
+   "type": "ResearcherCredential",
+   "issuedAt": 1795568296809
+  },
+  "0x6fc7222c0075fb3e2f1b85687f5ae9e18fed6599e747b9ff32ad4d9abcca983f": {
+   "credId": "0x6fc7222c0075fb3e2f1b85687f5ae9e18fed6599e747b9ff32ad4d9abcca983f",
+   "vc": {
+    "@context": [
+     "https://www.w3.org/ns/credentials/v2"
+    ],
+    "type": [
+     "VerifiableCredential",
+     "ResearcherCredential"
+    ],
+    "issuer": {
+     "id": "did:abg:31337:0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+     "name": "University A"
+    },
+    "validFrom": "2026-11-25T00:59:35.000Z",
+    "validUntil": "2027-11-25T00:59:35.000Z",
+    "credentialSubject": {
+     "id": "did:abg:31337:0x25d22ba16a6b61902a73190c52bd839f8185a045",
+     "name": "Jane Doe",
+     "role": "Researcher",
+     "department": "Biotechnology",
+     "clearanceLevel": 3,
+     "memberId": "UA-2026-0412"
+    },
+    "credentialStatus": {
+     "type": "TrustIDOnChainStatus",
+     "registry": "eip155:31337:0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0"
+    },
+    "nonce": "0xd6fee8d630e397c09def7568d1b3089e",
+    "proof": {
+     "type": "EcdsaSecp256k1RecoverySignature2020",
+     "created": "2026-11-25T00:59:35.000Z",
+     "verificationMethod": "did:abg:31337:0x70997970c51812dc3a010c7d01b50e0d17dc79c8#controller",
+     "proofPurpose": "assertionMethod",
+     "proofValue": "0x8f528357b60c07c49b6bebe776a329d3dd7a997ed5784d1740a4ff41bb99395314b8c50b781945ea7a604b562683de09e18f6088011b8012c6f646392d75e0ae1b"
+    }
+   },
+   "subject": "0x25d22ba16A6b61902A73190C52Bd839F8185A045",
+   "issuer": "universityA",
+   "type": "ResearcherCredential",
+   "issuedAt": 1795602968204
+  },
+  "0x71891b369fdf0a1c9757a78d7171a8898c4a5a0118fdf8f5638389e58a6bc896": {
+   "credId": "0x71891b369fdf0a1c9757a78d7171a8898c4a5a0118fdf8f5638389e58a6bc896",
+   "vc": {
+    "@context": [
+     "https://www.w3.org/ns/credentials/v2"
+    ],
+    "type": [
+     "VerifiableCredential",
+     "ResearcherCredential"
+    ],
+    "issuer": {
+     "id": "did:abg:31337:0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+     "name": "University A"
+    },
+    "validFrom": "2026-11-27T02:44:14.000Z",
+    "validUntil": "2027-11-27T02:44:14.000Z",
+    "credentialSubject": {
+     "id": "did:abg:31337:0xe5191ebdc187e003b2b088cbedd358c56e01c6f9",
+     "name": "BHARAT KUMAR SAH",
+     "role": "Researcher",
+     "department": "Biotechnology",
+     "clearanceLevel": 3,
+     "memberId": "UA-2026-0412"
+    },
+    "credentialStatus": {
+     "type": "TrustIDOnChainStatus",
+     "registry": "eip155:31337:0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0"
+    },
+    "nonce": "0x8f7ceeb92c64b348b5f9269280c9c330",
+    "proof": {
+     "type": "EcdsaSecp256k1RecoverySignature2020",
+     "created": "2026-11-27T02:44:14.000Z",
+     "verificationMethod": "did:abg:31337:0x70997970c51812dc3a010c7d01b50e0d17dc79c8#controller",
+     "proofPurpose": "assertionMethod",
+     "proofValue": "0x8028e26256d873972cf0f96b0ca8d6400e35975fce1f1a24918064634f3847cc019cf25f1d7ebdc9cc795f644da147d3e0dfd2d14444e8d08ba90d572835b2ec1c"
+    }
+   },
+   "subject": "0xE5191eBdC187e003B2b088CbeDd358C56e01c6f9",
+   "issuer": "universityA",
+   "type": "ResearcherCredential",
+   "issuedAt": 1795747569343
+  },
+  "0xbce35373c662eea1428cd1683f11a9aa7260455e3dce33ec0a9691805f6b7e60": {
+   "credId": "0xbce35373c662eea1428cd1683f11a9aa7260455e3dce33ec0a9691805f6b7e60",
+   "vc": {
+    "@context": [
+     "https://www.w3.org/ns/credentials/v2"
+    ],
+    "type": [
+     "VerifiableCredential",
+     "ResearcherCredential"
+    ],
+    "issuer": {
+     "id": "did:abg:31337:0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+     "name": "University A"
+    },
+    "validFrom": "2026-11-27T02:55:31.000Z",
+    "validUntil": "2027-11-27T02:55:31.000Z",
+    "credentialSubject": {
+     "id": "did:abg:31337:0x0946f8d9dd9288794ee05089a5018176c9607b33",
+     "name": "Jane Doe",
+     "role": "Researcher",
+     "department": "Biotechnology",
+     "clearanceLevel": 3,
+     "memberId": "UA-2026-0412"
+    },
+    "credentialStatus": {
+     "type": "TrustIDOnChainStatus",
+     "registry": "eip155:31337:0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0"
+    },
+    "nonce": "0xcc75f93a0619901fa358c9d81e09379f",
+    "proof": {
+     "type": "EcdsaSecp256k1RecoverySignature2020",
+     "created": "2026-11-27T02:55:31.000Z",
+     "verificationMethod": "did:abg:31337:0x70997970c51812dc3a010c7d01b50e0d17dc79c8#controller",
+     "proofPurpose": "assertionMethod",
+     "proofValue": "0x658c055507f7ac5bedea42e1c049a6b442a62bd44911f017e36be8160ef0f7891134ef641b4cf59592938bf7ec71c16ec995c7282260eea093357b04f723419f1c"
+    }
+   },
+   "subject": "0x0946F8d9dD9288794EE05089A5018176C9607B33",
+   "issuer": "universityA",
+   "type": "ResearcherCredential",
+   "issuedAt": 1795748143000
+  },
+  "0xbca5e3260a71ec0f50096baf3d4e7142b38d8750fe31094f39c66637e8d01bc2": {
+   "credId": "0xbca5e3260a71ec0f50096baf3d4e7142b38d8750fe31094f39c66637e8d01bc2",
+   "vc": {
+    "@context": [
+     "https://www.w3.org/ns/credentials/v2"
+    ],
+    "type": [
+     "VerifiableCredential",
+     "ResearcherCredential"
+    ],
+    "issuer": {
+     "id": "did:abg:31337:0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+     "name": "University A"
+    },
+    "validFrom": "2026-11-27T03:00:13.000Z",
+    "validUntil": "2027-11-27T03:00:13.000Z",
+    "credentialSubject": {
+     "id": "did:abg:31337:0x0946f8d9dd9288794ee05089a5018176c9607b33",
+     "name": "Jane Doe",
+     "role": "Researcher",
+     "department": "Biotechnology",
+     "clearanceLevel": 3,
+     "memberId": "UA-2026-0412"
+    },
+    "credentialStatus": {
+     "type": "TrustIDOnChainStatus",
+     "registry": "eip155:31337:0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0"
+    },
+    "nonce": "0x4437d9f9b49092595c8df763d650f657",
+    "proof": {
+     "type": "EcdsaSecp256k1RecoverySignature2020",
+     "created": "2026-11-27T03:00:13.000Z",
+     "verificationMethod": "did:abg:31337:0x70997970c51812dc3a010c7d01b50e0d17dc79c8#controller",
+     "proofPurpose": "assertionMethod",
+     "proofValue": "0x703bb2043598581f91f076173161c93cc2cab78300996a97ced825fe5d7b95b600d032a77465e3790bcf262fbeb57e763c0154c5310e9d85435c19f23ca9a50e1c"
+    }
+   },
+   "subject": "0x0946F8d9dD9288794EE05089A5018176C9607B33",
+   "issuer": "universityA",
+   "type": "ResearcherCredential",
+   "issuedAt": 1795748998298
+  },
+  "0x3f5d0c7e589d845abc4e2698b4244910e6e70ab5000dfec3543d5e3cc91635c4": {
+   "credId": "0x3f5d0c7e589d845abc4e2698b4244910e6e70ab5000dfec3543d5e3cc91635c4",
+   "vc": {
+    "@context": [
+     "https://www.w3.org/ns/credentials/v2"
+    ],
+    "type": [
+     "VerifiableCredential",
+     "ResearcherCredential"
+    ],
+    "issuer": {
+     "id": "did:abg:31337:0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+     "name": "University A"
+    },
+    "validFrom": "2026-11-27T03:26:48.000Z",
+    "validUntil": "2027-11-27T03:26:48.000Z",
+    "credentialSubject": {
+     "id": "did:abg:31337:0xccbe4d1048b2dc8f313ea29b1ee92cce4e062d29",
+     "name": "BHARAT KUMAR SAH",
+     "role": "Researcher",
+     "department": "Biotechnology",
+     "clearanceLevel": 3,
+     "memberId": "UA-2026-0412"
+    },
+    "credentialStatus": {
+     "type": "TrustIDOnChainStatus",
+     "registry": "eip155:31337:0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0"
+    },
+    "nonce": "0x30006fd34565d7abe5098d35b178d04d",
+    "proof": {
+     "type": "EcdsaSecp256k1RecoverySignature2020",
+     "created": "2026-11-27T03:26:48.000Z",
+     "verificationMethod": "did:abg:31337:0x70997970c51812dc3a010c7d01b50e0d17dc79c8#controller",
+     "proofPurpose": "assertionMethod",
+     "proofValue": "0x4e6a6cd6967a88bee075ff5acbfb96ef0d6e3cc711539d9b1db72c181af64b3a3c7388a52a63749f5ac863012aafe8482d6797044bc0d8de9a2b5c62355ab6761b"
+    }
+   },
+   "subject": "0xcCbe4d1048B2Dc8f313eA29b1ee92CCE4e062D29",
+   "issuer": "universityA",
+   "type": "ResearcherCredential",
+   "issuedAt": 1795750020986
+  },
+  "0xd3677ea7fa9b9478d2b0de265b00e3a539a5ed170d77fa236d720ff203b43b0b": {
+   "credId": "0xd3677ea7fa9b9478d2b0de265b00e3a539a5ed170d77fa236d720ff203b43b0b",
+   "vc": {
+    "@context": [
+     "https://www.w3.org/ns/credentials/v2"
+    ],
+    "type": [
+     "VerifiableCredential",
+     "ResearcherCredential"
+    ],
+    "issuer": {
+     "id": "did:abg:31337:0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+     "name": "University A"
+    },
+    "validFrom": "2026-11-30T04:33:28.000Z",
+    "validUntil": "2027-11-30T04:33:28.000Z",
+    "credentialSubject": {
+     "id": "did:abg:31337:0x7b4a4dacb754fa4915c5833a5592d0c032ac8e8f",
+     "name": "Bharat Kumar",
+     "role": "Researcher",
+     "department": "Biotechnology",
+     "clearanceLevel": 3,
+     "memberId": "UA-2026-0412"
+    },
+    "credentialStatus": {
+     "type": "TrustIDOnChainStatus",
+     "registry": "eip155:31337:0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0"
+    },
+    "nonce": "0x259f0d5ab19b5bbc0227c122e16b28f8",
+    "proof": {
+     "type": "EcdsaSecp256k1RecoverySignature2020",
+     "created": "2026-11-30T04:33:28.000Z",
+     "verificationMethod": "did:abg:31337:0x70997970c51812dc3a010c7d01b50e0d17dc79c8#controller",
+     "proofPurpose": "assertionMethod",
+     "proofValue": "0xc3e831296be472b80424da762c181298c295b5f82e4d78bd8e2a2e651c0026c874a4e5cbac52b26837884c09f2f1bd667eab53dec0e81bc6d826eeb50a9b0b421c"
+    }
+   },
+   "subject": "0x7b4A4Dacb754Fa4915c5833a5592D0c032ac8e8F",
+   "issuer": "universityA",
+   "type": "ResearcherCredential",
+   "issuedAt": 1796013238061
+  },
+  "0x9969e013bd9ee29715fe71a4c1c1b93c574c13615d0b6f66060777e3dd874f49": {
+   "credId": "0x9969e013bd9ee29715fe71a4c1c1b93c574c13615d0b6f66060777e3dd874f49",
+   "vc": {
+    "@context": [
+     "https://www.w3.org/ns/credentials/v2"
+    ],
+    "type": [
+     "VerifiableCredential",
+     "ResearcherCredential"
+    ],
+    "issuer": {
+     "id": "did:abg:31337:0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+     "name": "University A"
+    },
+    "validFrom": "2026-11-30T05:20:59.000Z",
+    "validUntil": "2027-11-30T05:20:59.000Z",
+    "credentialSubject": {
+     "id": "did:abg:31337:0xb5c4199dd4c8cf743362979115b5c7c429d2863b",
+     "name": "Bharat Kumar Sah",
+     "role": "Researcher",
+     "department": "Biotechnology",
+     "clearanceLevel": 3,
+     "memberId": "UA-2026-0412"
+    },
+    "credentialStatus": {
+     "type": "TrustIDOnChainStatus",
+     "registry": "eip155:31337:0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0"
+    },
+    "nonce": "0xb5ced3840d8f309e77e607bc25d4f017",
+    "proof": {
+     "type": "EcdsaSecp256k1RecoverySignature2020",
+     "created": "2026-11-30T05:20:59.000Z",
+     "verificationMethod": "did:abg:31337:0x70997970c51812dc3a010c7d01b50e0d17dc79c8#controller",
+     "proofPurpose": "assertionMethod",
+     "proofValue": "0x7d659e818978cb0693185b8fbdb562af0609ceeee27b4c5eb937ed58736d28a76baacf44af2dbe6d302a9b3698c5ba833e45417e695e2ecf41be5c692bc2e0af1c"
+    }
+   },
+   "subject": "0xb5C4199dd4c8cf743362979115B5c7C429D2863B",
+   "issuer": "universityA",
+   "type": "ResearcherCredential",
+   "issuedAt": 1796016097315
+  }
+ },
+ "assets": {
+  "0xbc5bf12eb53835de3d72a743957b2ab82233811852471da74fc0db107dece189": {
+   "assetId": "0xbc5bf12eb53835de3d72a743957b2ab82233811852471da74fc0db107dece189",
+   "description": "",
+   "filename": "genomics_2026.csv",
+   "mimeType": "text/csv",
+   "size": 218,
+   "envelope": {
+    "alg": "AES-256-GCM",
+    "iv": "51RNaXFPlUZrdMTZ",
+    "tag": "nQwopPXuxaXWy8C4Fkmwgg==",
+    "wrappedKey": "QkJCY+FMHIaZqqNmOqZItQCLI3a3NJtiQuSALGLsUC4=",
+    "wrapIv": "IYQRC2zPy7XlGLwh",
+    "wrapTag": "xIPatUkoujy7aHwnANZ7vQ=="
+   },
+   "credentialType": "ResearcherCredential",
+   "rules": [
+    {
+     "attr": "role",
+     "op": "in",
+     "value": [
+      "Researcher",
+      "Faculty"
+     ]
+    },
+    {
+     "attr": "clearanceLevel",
+     "op": "gte",
+     "value": 2
+    }
+   ],
+   "createdAt": 1792665154083
+  },
+  "0x75ff445de0126daee5ae506f363acc679698bfc380a651d25dca21ee45fb4835": {
+   "assetId": "0x75ff445de0126daee5ae506f363acc679698bfc380a651d25dca21ee45fb4835",
+   "description": "",
+   "filename": "genomics_2026.csv",
+   "mimeType": "text/csv",
+   "size": 218,
+   "envelope": {
+    "alg": "AES-256-GCM",
+    "iv": "8cOfW7mnT4MTNULj",
+    "tag": "UjTAmGvHWfRbmm8hruRrzQ==",
+    "wrappedKey": "bieuIoC5RHVqmfjRGtfZZRpRUzMbehS7aYlMpwlrcMI=",
+    "wrapIv": "4PewusLaRTRgnEuY",
+    "wrapTag": "LT3pyPkg0ToHVpdlm7Bg5Q=="
+   },
+   "credentialType": "ResearcherCredential",
+   "rules": [
+    {
+     "attr": "role",
+     "op": "in",
+     "value": [
+      "Researcher",
+      "Faculty"
+     ]
+    },
+    {
+     "attr": "clearanceLevel",
+     "op": "gte",
+     "value": 2
+    }
+   ],
+   "createdAt": 1795603057554
+  },
+  "0x66f712a7fd1873815af5b3ac46ac7aebc8e54855b5f907a9a7122067ca6ddbed": {
+   "assetId": "0x66f712a7fd1873815af5b3ac46ac7aebc8e54855b5f907a9a7122067ca6ddbed",
+   "description": "",
+   "filename": "genomics_2026.csv",
+   "mimeType": "text/csv",
+   "size": 218,
+   "envelope": {
+    "alg": "AES-256-GCM",
+    "iv": "D3xKOyozpzYDePrn",
+    "tag": "KDaUkQKfvmHh2sPdZF4xEA==",
+    "wrappedKey": "mzqfcETiILM/XJKgGV3p3JiOdORb/TjGdirPCefvW/8=",
+    "wrapIv": "i9ud4K+2nIh7wL0A",
+    "wrapTag": "rEOuureGgTC/2uVATzDVRw=="
+   },
+   "credentialType": "ResearcherCredential",
+   "rules": [
+    {
+     "attr": "role",
+     "op": "in",
+     "value": [
+      "Researcher",
+      "Faculty"
+     ]
+    },
+    {
+     "attr": "clearanceLevel",
+     "op": "gte",
+     "value": 2
+    }
+   ],
+   "createdAt": 1795747807163
+  },
+  "0x8e5b95f35ec41a5870cf945c00ecad0ca299631c6ff43fa295fe963cef45c829": {
+   "assetId": "0x8e5b95f35ec41a5870cf945c00ecad0ca299631c6ff43fa295fe963cef45c829",
+   "description": "",
+   "filename": "genomics_2026.csv",
+   "mimeType": "text/csv",
+   "size": 218,
+   "envelope": {
+    "alg": "AES-256-GCM",
+    "iv": "VCvWAAY7s3joOb0f",
+    "tag": "TJMkaNQD1i3ZgtuE2WeTqA==",
+    "wrappedKey": "POFK08vk8kq2SsFhYdoncPFUS7oeGAwspCmh5gtapbw=",
+    "wrapIv": "Qqm6RyKGir8K52/5",
+    "wrapTag": "mHgEItJ1D+Lp211rZ68pNQ=="
+   },
+   "credentialType": "ResearcherCredential",
+   "rules": [
+    {
+     "attr": "role",
+     "op": "in",
+     "value": [
+      "Researcher",
+      "Faculty"
+     ]
+    },
+    {
+     "attr": "clearanceLevel",
+     "op": "gte",
+     "value": 2
+    }
+   ],
+   "createdAt": 1795747935590
+  },
+  "0x0b56b1c500e7e60419ecb409f59f5b6f341ea148064e3f91360a8e346924f438": {
+   "assetId": "0x0b56b1c500e7e60419ecb409f59f5b6f341ea148064e3f91360a8e346924f438",
+   "description": "",
+   "filename": "genomics_2026.csv",
+   "mimeType": "text/csv",
+   "size": 218,
+   "envelope": {
+    "alg": "AES-256-GCM",
+    "iv": "tMGFHfQOckgB4yYA",
+    "tag": "qbzohe/aZBwhXUXNL6qaBg==",
+    "wrappedKey": "TcNjOcws9LPmWPCkLQ1AXe7zvDE6f2xiFMo0qMLtu6M=",
+    "wrapIv": "IWMs/IMvLf5+n4kj",
+    "wrapTag": "rOXRuHUVMvMb7g2Blpr33w=="
+   },
+   "credentialType": "ResearcherCredential",
+   "rules": [
+    {
+     "attr": "role",
+     "op": "in",
+     "value": [
+      "Researcher",
+      "Faculty"
+     ]
+    },
+    {
+     "attr": "clearanceLevel",
+     "op": "gte",
+     "value": 3
+    }
+   ],
+   "createdAt": 1795748050367
+  },
+  "0x90f223030a4c5f2ebb7b4502251e99b3a0b80d35f09b195d62b192492c7d75e1": {
+   "assetId": "0x90f223030a4c5f2ebb7b4502251e99b3a0b80d35f09b195d62b192492c7d75e1",
+   "description": "",
+   "filename": "genomics_2026.csv",
+   "mimeType": "text/csv",
+   "size": 218,
+   "envelope": {
+    "alg": "AES-256-GCM",
+    "iv": "y+U4L+IGhfai/gi3",
+    "tag": "ktjndF8yPgAb8Ig+0UKtsQ==",
+    "wrappedKey": "lxJhl2Jb0v+JI8n/2cuziT642YsfouXiT+LOWmDAjlc=",
+    "wrapIv": "99gTzoo8yl/OcPMd",
+    "wrapTag": "OoK0Yb8DBEPXXEVjnSrGXg=="
+   },
+   "credentialType": "ResearcherCredential",
+   "rules": [
+    {
+     "attr": "role",
+     "op": "in",
+     "value": [
+      "Researcher",
+      "Faculty"
+     ]
+    },
+    {
+     "attr": "clearanceLevel",
+     "op": "gte",
+     "value": 2
+    }
+   ],
+   "createdAt": 1795748165320
+  },
+  "0xe63b3c45b445b496a5a034ae6676e2b81c0b83155983143a70f6be64f68e75ca": {
+   "assetId": "0xe63b3c45b445b496a5a034ae6676e2b81c0b83155983143a70f6be64f68e75ca",
+   "description": "",
+   "filename": "genomics_2026.csv",
+   "mimeType": "text/csv",
+   "size": 218,
+   "envelope": {
+    "alg": "AES-256-GCM",
+    "iv": "L/C1Fj+xAAGC43Jw",
+    "tag": "2Lbe2e3/hz4/KTHl3YF4lQ==",
+    "wrappedKey": "PbIHV8wtbRXWRuK08DJyyeOh2Ps+gdjoBf52e+lWEF8=",
+    "wrapIv": "T9Z3ji+g06jlt1PL",
+    "wrapTag": "fbqX2tQY+dZHdVAdYKK7WA=="
+   },
+   "credentialType": "ResearcherCredential",
+   "rules": [
+    {
+     "attr": "role",
+     "op": "in",
+     "value": [
+      "Researcher",
+      "Faculty"
+     ]
+    },
+    {
+     "attr": "clearanceLevel",
+     "op": "gte",
+     "value": 2
+    }
+   ],
+   "createdAt": 1795750036547
+  },
+  "0x522a55359738602ba627f9bb3f278006f7df647b57a4de808cc85d552f2279fd": {
+   "assetId": "0x522a55359738602ba627f9bb3f278006f7df647b57a4de808cc85d552f2279fd",
+   "description": "",
+   "filename": "genomics_2026.csv",
+   "mimeType": "text/csv",
+   "size": 218,
+   "envelope": {
+    "alg": "AES-256-GCM",
+    "iv": "tCSAN+Pf3i73tCzO",
+    "tag": "vSX/NIIskyc2zQwzy1Da/Q==",
+    "wrappedKey": "9JY49dAqOfiIw+6oxRK/5NOx8LqByb9bbOR61yW0WJE=",
+    "wrapIv": "sHcEOPHpTCVD/ful",
+    "wrapTag": "NYcSq2bkjKIsgr1ZJYXZIw=="
+   },
+   "credentialType": "ResearcherCredential",
+   "rules": [
+    {
+     "attr": "role",
+     "op": "in",
+     "value": [
+      "Researcher",
+      "Faculty"
+     ]
+    },
+    {
+     "attr": "clearanceLevel",
+     "op": "gte",
+     "value": 2
+    }
+   ],
+   "createdAt": 1796013265193
+  }
+ },
+ "challenges": {
+  "e1c5a757777a66471b22d7a336818e1d": {
+   "challenge": "e1c5a757777a66471b22d7a336818e1d",
+   "purpose": "inbox",
+   "resource": null,
+   "expiresAt": 1796013572609,
+   "used": true,
+   "usedAt": 1796013272652
+  },
+  "efca1316f32e5920d27f3cf31aee5fe8": {
+   "challenge": "efca1316f32e5920d27f3cf31aee5fe8",
+   "purpose": "present",
+   "resource": "0x522a55359738602ba627f9bb3f278006f7df647b57a4de808cc85d552f2279fd",
+   "expiresAt": 1796013580851,
+   "used": true,
+   "usedAt": 1796013280898
+  },
+  "f0ca4b3fafa4c2c51a8f4a09b4e947cc": {
+   "challenge": "f0ca4b3fafa4c2c51a8f4a09b4e947cc",
+   "purpose": "present",
+   "resource": "0x522a55359738602ba627f9bb3f278006f7df647b57a4de808cc85d552f2279fd",
+   "expiresAt": 1796013704281,
+   "used": true,
+   "usedAt": 1796013404331
+  },
+  "ab6d613218262186c107b50cc26b47cd": {
+   "challenge": "ab6d613218262186c107b50cc26b47cd",
+   "purpose": "present",
+   "resource": "0x522a55359738602ba627f9bb3f278006f7df647b57a4de808cc85d552f2279fd",
+   "expiresAt": 1796013704616,
+   "used": true,
+   "usedAt": 1796013404659
+  },
+  "51559436aeb003c8cf5b3956e140ef6d": {
+   "challenge": "51559436aeb003c8cf5b3956e140ef6d",
+   "purpose": "present",
+   "resource": "0x522a55359738602ba627f9bb3f278006f7df647b57a4de808cc85d552f2279fd",
+   "expiresAt": 1796013704950,
+   "used": true,
+   "usedAt": 1796013404993
+  },
+  "85d8c5e7b0b27094397d6d3f3832cf0a": {
+   "challenge": "85d8c5e7b0b27094397d6d3f3832cf0a",
+   "purpose": "download",
+   "resource": "0x522a55359738602ba627f9bb3f278006f7df647b57a4de808cc85d552f2279fd",
+   "expiresAt": 1796013705318,
+   "used": true,
+   "usedAt": 1796013405327
+  },
+  "dcc70b21096c9c49b092289ccc6b0c41": {
+   "challenge": "dcc70b21096c9c49b092289ccc6b0c41",
+   "purpose": "download",
+   "resource": "0x522a55359738602ba627f9bb3f278006f7df647b57a4de808cc85d552f2279fd",
+   "expiresAt": 1796013705537,
+   "used": true,
+   "usedAt": 1796013405543
+  },
+  "87f1ab4c3cb64b31269ddd4c4361b4fa": {
+   "challenge": "87f1ab4c3cb64b31269ddd4c4361b4fa",
+   "purpose": "inbox",
+   "resource": null,
+   "expiresAt": 1796013770298,
+   "used": true,
+   "usedAt": 1796013470323
+  },
+  "8c8af9098b3b9e670138de8b7b970318": {
+   "challenge": "8c8af9098b3b9e670138de8b7b970318",
+   "purpose": "download",
+   "resource": "0x522a55359738602ba627f9bb3f278006f7df647b57a4de808cc85d552f2279fd",
+   "expiresAt": 1796014443039,
+   "used": true,
+   "usedAt": 1796014143046
+  },
+  "2251b57ed99403da81b75a8998c5fec2": {
+   "challenge": "2251b57ed99403da81b75a8998c5fec2",
+   "purpose": "download",
+   "resource": "0x522a55359738602ba627f9bb3f278006f7df647b57a4de808cc85d552f2279fd",
+   "expiresAt": 1796015451239,
+   "used": true,
+   "usedAt": 1796015151253
+  },
+  "c24499c9e6e2fcbe985f0bbc1066d7de": {
+   "challenge": "c24499c9e6e2fcbe985f0bbc1066d7de",
+   "purpose": "inbox",
+   "resource": null,
+   "expiresAt": 1796016422508,
+   "used": true,
+   "usedAt": 1796016122520
+  }
+ }
+}
