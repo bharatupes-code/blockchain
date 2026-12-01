@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TrustID Console</title>
+  <meta name="description" content="Blockchain-based identity, access control and digital asset management — ABGROUP prototype">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&family=Saira+Semi+Condensed:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="rail" aria-label="Sections">
+      <a class="brand" href="#overview" aria-label="TrustID home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 35 11.5v17L20 37 5 28.5v-17Z" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/></svg>
+        <span class="brand-text"><strong>TrustID</strong><small>by ABGROUP</small></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#overview" data-view="overview"><span class="nav-title">Overview</span><span class="nav-sub">Network and walkthrough</span></a>
+        <a href="#issuer" data-view="issuer"><span class="nav-title">University A</span><span class="nav-sub">Credential issuer</span></a>
+        <a href="#wallet" data-view="wallet"><span class="nav-title">Jane's wallet</span><span class="nav-sub">Credential holder</span></a>
+        <a href="#institute" data-view="institute"><span class="nav-title">Research Institute B</span><span class="nav-sub">Verifier and data owner</span></a>
+        <a href="#attacks" data-view="attacks"><span class="nav-title">Attack lab</span><span class="nav-sub">Try to break it</span></a>
+        <a href="#audit" data-view="audit"><span class="nav-title">Audit trail</span><span class="nav-sub">On-chain event log</span></a>
+      </nav>
+      <p class="rail-foot">Local prototype. Organisation keys are public development keys.</p>
+    </aside>
+
+    <div class="stage">
+      <header class="topbar">
+        <div class="chain" id="chain-status" aria-live="polite">
+          <span class="dot" id="chain-dot"></span>
+          <span id="chain-text">Connecting to blockchain…</span>
+        </div>
+        <button class="btn ghost small" id="time-travel" type="button" title="Advance the blockchain clock to test expiry">Skip ahead 31 days</button>
+      </header>
+      <main id="main" tabindex="-1"></main>
+    </div>
+  </div>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <dialog id="modal" class="modal"><div id="modal-body"></div></dialog>
+
+  <script src="/vendor/ethers.umd.min.js"></script>
+  <script src="/shared/protocol.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
